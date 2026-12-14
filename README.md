@@ -4,7 +4,7 @@
 
 A chain-reaction machine of twenty-six stages on an inventor's attic bench, made with [Daedala](https://github.com/metavert-io/daedala) and played back in three.js WebGPU. It is the hour before dawn, and the machine's job is to make a cup of tea, but it cannot finish without the sun: halfway through it draws the curtain back, and the sunrise, through a burning glass, lights the last fuse. Every stage is simulated, in one run of Daedala's `machine` op: rigid bodies on Rapier with hinges, ropes over pulleys and onto drums, gears, fuses and bellows, with cloth, water and sand coupled to them frame by frame. Two Daedala features carry it: the project is written against **edition 2** of Daedala's defaults, where collisions and containment are on, and its parts **collide as they are drawn**, so what you see is what collided.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/6859133e-77fc-402c-8cbb-60a7b3074085
 
 **See it live** at [metavert.io/3dweb/rigmarole](https://metavert.io/3dweb/rigmarole), in a browser with WebGPU.
 
