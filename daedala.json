@@ -1,0 +1,42 @@
+{
+  "name": "rigmarole",
+  "title": "Rigmarole",
+  "edition": 2,
+  "description": "A chain-reaction machine on an inventor's attic bench that waits for the sunrise to make a cup of tea: twenty-six stages, each set off by the one before, simulated with Daedala (rigid bodies with hinges, ropes, pulleys and gears; fuses lit by a candle and by the sun through a burning glass; bellows, a sail, water and sand) and played back in three.js WebGPU with a directed camera, captions and sound.",
+  "thumbnail": {
+    "src": "thumbnail.jpg",
+    "alt": "An attic workbench in the first sun: the curtain half drawn back from the window, a beam of sunlight across the bench, and a chain-reaction machine along it: wooden rails and a brass wire helix, a pennant up its mast, a copper urn steaming over a teacup, a line of fallen dominoes and a book, a candle, and a hopper and bucket"
+  },
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "scenes": [
+    "scenes/*.ts"
+  ],
+  "bakes": [
+    {
+      "name": "bake",
+      "run": "node --import ./tools/register.mjs bake.mjs",
+      "outputs": [
+        "web/public/data/**"
+      ],
+      "scenes": [
+        "scenes/machine.ts"
+      ],
+      "doc": "The machine's run: every part's track, the cloth and ropes, the hits, events and stages (machine.json), and the water's and sand's particle caches, in web/public/data/run."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "params": "daedala.params.json",
+  "page": {
+    "url": "https://metavert.io/3dweb/rigmarole",
+    "dev": "http://127.0.0.1:5173/",
+    "preview": "http://127.0.0.1:4173/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "entry": "index.html",
+    "shot": "node tools/shot.mjs <url> <out.png> 8000"
+  },
+  "daedala": ">=0.1.1"
+}

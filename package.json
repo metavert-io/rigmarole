@@ -1,0 +1,28 @@
+{
+  "name": "rigmarole",
+  "private": true,
+  "type": "module",
+  "description": "A chain-reaction machine on an inventor's attic bench that waits for the sunrise to make a cup of tea: twenty-six stages simulated with Daedala (rigid bodies, ropes, gears, fuses, bellows, cloth, water and sand) and played back in three.js WebGPU.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "bake": "node --import ./tools/register.mjs tools/daedala-cli.mjs bake",
+    "test": "node --import ./tools/register.mjs tools/daedala-cli.mjs test scenes",
+    "daedala": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "shot": "node tools/shot.mjs",
+    "audit": "node tools/penetration.mjs"
+  },
+  "dependencies": {
+    "daedala": "github:metavert-io/daedala#87a297c5be0bf85539277f5f69dd863fe755a85a",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0",
+    "vite": "^7.0.0"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rigmarole</title>
+<link rel="stylesheet" href="./src/ui.css">
+</head>
+<body>
+<div id="app"></div>
+<div id="loading"><div class="spin"></div><p id="loadmsg">starting…</p></div>
+
+<div id="title">
+  <div class="card">
+    <p class="kicker">A chain-reaction machine</p>
+    <h1>Rigmarole</h1>
+    <p class="lede">An inventor's attic, the hour before dawn. On the bench, a machine waits for the sunrise to make a cup of tea: twenty-six stages, each set off by the one before, every one simulated.</p>
+    <button id="start" type="button"><span class="bell"></span>Press the bell-push</button>
+    <p class="hint">Sound comes on when you start. Space pauses; F frees the camera; drag the timeline to scrub.</p>
+  </div>
+</div>
+
+<div id="hud">
+  <div id="step">&nbsp;</div>
+  <div id="caption"><h2 id="captitle"></h2><p id="capbody"></p><small id="capsolver"></small></div>
+</div>
+
+<div id="bar">
+  <button id="play" type="button" title="Play or pause (space)">&#9208;</button>
+  <button id="replay" type="button" title="Replay">&#8634;</button>
+  <div id="track"><input id="timeline" type="range" min="0" max="100" step="0.01" value="0" aria-label="Timeline"><div id="marks"></div></div>
+  <span id="clock">0.0 s</span>
+  <button id="free" type="button" title="Free camera (F): drag to look round">Free camera</button>
+  <button id="sound" type="button" class="off" title="Sound on or off">Sound</button>
+</div>
+
+<div id="end">
+  <div class="card small">
+    <h2>Tea is served.</h2>
+    <p>Twenty-six stages, one press of a button. Every hit, pour and pull you saw was computed: rigid bodies on Rapier with ropes, gears, fuses and bellows; cloth; water and sand on the GPU; all of it checked stage by stage with Daedala.</p>
+    <button id="endreplay" type="button">Watch it again</button>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
