@@ -18,7 +18,7 @@
     "audit": "node tools/penetration.mjs"
   },
   "dependencies": {
-    "daedala": "github:metavert-io/daedala#87a297c5be0bf85539277f5f69dd863fe755a85a",
+    "daedala": "github:metavert-io/daedala#v0.1.2",
     "three": "0.187.0"
   },
   "devDependencies": {
